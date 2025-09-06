@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chronicles of Legend - Epic Life Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="parchment-background"></div>
+    
+    <header class="header">
+        <div class="header-content">
+            <h1 class="title">⚔️ Chronicles of Legend ⚔️</h1>
+            <p class="subtitle">Epic Tales of Daily Adventures</p>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="dashboard">
+            <div class="controls">
+                <button id="refresh-btn" class="magic-button">🔮 Refresh Chronicles</button>
+                <div class="chronicle-count">
+                    <span id="chronicle-count">0 Chronicles Found</span>
+                </div>
+            </div>
+
+            <div class="chronicles-grid" id="chronicles-grid">
+                <div class="loading-scroll">
+                    <div class="scroll-text">📜 Loading Epic Chronicles...</div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="chronicle-modal">
+        <div class="modal-content scroll-container">
+            <div class="modal-header">
+                <h2 id="modal-title">Chronicle Details</h2>
+                <button class="close-btn" id="close-modal">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="timestamp" id="modal-timestamp"></div>
+                <div class="chronicle-content" id="modal-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

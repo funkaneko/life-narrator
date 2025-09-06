@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(chmod:*)",
+      "Bash(node:*)",
+      "Bash(sudo chown:*)",
+      "Bash(curl:*)"
+    ],
+    "deny": []
+  }
+}
